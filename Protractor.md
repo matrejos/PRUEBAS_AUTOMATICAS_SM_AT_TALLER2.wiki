@@ -17,13 +17,12 @@ Navegar a un héroe desde el dashboard, navegar a un héroe desde la lista de h�
 * Adicionar el siguiente código en el archivo "app.e2e-spec.ts" ubicado en la carpeta "tour-of-heroes-cli-master\e2e\src".<br>
 <img src="https://user-images.githubusercontent.com/64454984/91646749-0f98ac80-ea18-11ea-8ec7-de04282a8f1b.png" width="70%" heigth="30%"><br><br>
 
-### Editar un héroe
+### Editar, eliminar un héroe
 Prueba de las funcionalidades de búscar, actualizar y eliminar.
 Adicioar el siguiente código en el archivo "app.e2e-spec.ts" ubicado en la carpeta "tour-of-heroes-cli-master\e2e\src".<br>
 <img src="https://user-images.githubusercontent.com/64454984/91646755-16bfba80-ea18-11ea-8c4a-bc8c2df8a69f.png" width="70%" heigth="30%"><br><br>
 
-### Eliminar un héroe
-Prueba de las funcionalidades de búscar, actualizar y eliminar.
-Adicioar el siguiente código en el archivo "app.e2e-spec.ts" ubicado en la carpeta "tour-of-heroes-cli-master\e2e\src".<br>
+### Resultado de la prueba
+A continuación se visualiza como debe ser el restulado de las pruebas".<br>
 <img src="https://user-images.githubusercontent.com/64454984/91646760-23441300-ea18-11ea-8591-9a6f9feb0f30.png" width="70%" heigth="30%"><br><br>
 
