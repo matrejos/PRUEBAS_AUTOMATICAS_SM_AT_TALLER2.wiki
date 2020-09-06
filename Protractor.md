@@ -26,3 +26,8 @@ Adicioar el siguiente código en el archivo "app.e2e-spec.ts" ubicado en la carp
 A continuación se visualiza como debe ser el restulado de las pruebas".<br>
 <img src="https://user-images.githubusercontent.com/64454984/91646760-23441300-ea18-11ea-8591-9a6f9feb0f30.png" width="70%" heigth="30%"><br><br>
 
+### Headless testing en Protractor
+A continuación se visualiza el resultado de la prueba de manera _Headless_
+<img src="https://user-images.githubusercontent.com/64454984/91646760-23441300-ea18-11ea-8591-9a6f9feb0f30.png" width="70%" heigth="30%"><br><br>
+
+
