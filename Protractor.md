@@ -28,6 +28,6 @@ A continuación se visualiza como debe ser el restulado de las pruebas".<br>
 
 ### Headless testing en Protractor
 A continuación se visualiza el resultado de la prueba de manera _Headless_
-<img src="https://user-images.githubusercontent.com/64454984/91646760-23441300-ea18-11ea-8591-9a6f9feb0f30.png" width="70%" heigth="30%"><br><br>
+<img src="https://user-images.githubusercontent.com/64454984/92321318-9b996e00-efee-11ea-8a99-8d7ef1a8243a.png" width="70%" heigth="30%"><br><br>
 
 
